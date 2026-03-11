@@ -1,0 +1,60 @@
+Quelles sont les trois bibliothèques Python fondamentales nécessaires avant de commencer un projet de Machine Learning débutant ?,"Python basics, pandas et NumPy."
+Quels concepts statistiques de base sont requis pour aborder les projets de Machine Learning de niveau débutant ?,La compréhension de la moyenne et de la variance.
+"Pour les projets intermédiaires, quelle bibliothèque standard de Machine Learning en Python est indispensable ?",scikit-learn.
+"Dans le cadre d'un projet de prédiction du $churn$ client, quel est l'objectif principal ?",Identifier les clients susceptibles de quitter un service d'abonnement.
+Quel algorithme de classification est couramment utilisé pour la prédiction du $churn$ client ?,La régression logistique.
+Pourquoi le projet de prédiction du $churn$ est-il jugé pertinent lors d'un entretien d'embauche ?,Il s'agit de l'un des cas d'utilisation les plus courants et les plus rentables en entreprise.
+Quel algorithme est suggéré pour le projet de détection de maladies cardiaques ?,L'algorithme KNN ($K$-Nearest Neighbors).
+"Dans le domaine de la santé, pourquoi le compromis entre précision et rappel est-il plus critique que l'exactitude ($accuracy$) ?",Parce que les faux négatifs peuvent avoir des conséquences réelles et graves pour les patients.
+Quel algorithme classique est utilisé pour prédire le prix des maisons à partir de caractéristiques comme la surface et l'emplacement ?,La régression linéaire.
+Pourquoi le dataset Ames Housing est-il préféré au dataset Boston Housing dans scikit-learn ?,Le dataset Boston a été déprécié en raison de préoccupations éthiques liées à l'une de ses caractéristiques.
+"Dans la prédiction des prix immobiliers, quelle compétence permet de transformer des données brutes en entrées plus performantes pour le modèle ?",Le $feature\ engineering$ (ingénierie des caractéristiques).
+Quel est l'objectif d'un classificateur de SMS $spam$ ?,Classer les messages comme $spam$ ou non $spam$ en fonction de leur contenu textuel.
+Quelle technique de vectorisation est utilisée pour transformer du texte brut en nombres dans un classificateur de $spam$ ?,La méthode TF-IDF ($Term\ Frequency-Inverse\ Document\ Frequency$).
+Quel algorithme de classification probabiliste est traditionnellement associé au projet de filtrage de $spam$ ?,Le classificateur Naive Bayes.
+Qu'est-ce que la segmentation client dans le contexte du Machine Learning ?,Le regroupement de clients selon leurs comportements d'achat sans utiliser de données étiquetées.
+La segmentation client est un exemple d'apprentissage _____.,non supervisé
+Quel algorithme de partitionnement de données est utilisé pour la segmentation client ?,L'algorithme K-means.
+Quelle technique de réduction de dimension est souvent couplée au clustering pour visualiser les segments de clients ?,L'Analyse en Composantes Principales (PCA).
+"Pour prédire les salaires des développeurs sur Stack Overflow, quel outil scikit-learn permet de gérer proprement le nettoyage et la modélisation ?",Les $pipelines$ de scikit-learn.
+Quel algorithme de $gradient\ boosting$ est suggéré pour le projet intermédiaire de prédiction de salaire ?,XGBoost.
+"Dans la détection de fraude par carte bancaire, quel est le principal défi lié à la nature des données ?","Le déséquilibre extrême des classes (moins de $0,2\%$ de transactions frauduleuses)."
+"Pourquoi une exactitude ($accuracy$) de $99,8\%$ peut-elle être un signe d'échec dans un modèle de détection de fraude ?",Le modèle peut simplement prédire « non-fraude » pour chaque cas sans jamais détecter de fraude réelle.
+Quelle technique de suréchantillonnage de la classe minoritaire est utilisée dans le projet de détection de fraude ?,SMOTE ($Synthetic\ Minority\ Over-sampling\ Technique$).
+Quelle étape supplémentaire transforme un projet d'analyse de sentiment de niveau débutant en projet intermédiaire ?,Le déploiement sous forme d'application fonctionnelle (via Streamlit).
+"Dans la prédiction des coûts d'assurance, que signifie un « effet d'interaction » ?",L'effet d'une variable (ex: tabagisme) se multiplie ou change en fonction d'une autre (ex: IMC).
+Quel outil de $Deep\ Learning$ est utilisé pour prédire les rendements du marché des introductions en bourse (IPO) ?,PyTorch.
+Nommez deux techniques de régularisation pratiquées dans le projet de prédiction d'IPO avec PyTorch.,Le $dropout$ et la $batch\ normalization$.
+Pourquoi les découpages train/test classiques échouent-ils souvent sur les données boursières ?,Ils entraînent une fuite de données temporelles ($data\ leakage$) en utilisant le futur pour prédire le passé.
+Quelle méthode de validation rigoureuse est recommandée pour les projets de séries temporelles boursières ?,Le $backtesting$ (ou validation par fenêtre glissante).
+Que signifie l'acronyme RAG dans le contexte des systèmes de Q&A documentaire ?,Retrieval-Augmented Generation.
+Quels sont les trois composants technologiques d'un système RAG ?,"Une base de données vectorielle, un modèle d'embedding et un LLM (Modèle de Langage Étendu)."
+Quels frameworks d'orchestration sont mentionnés pour construire un système RAG ?,LangChain ou LlamaIndex.
+Quel outil permet de transformer un modèle entraîné en une API de production ?,FastAPI.
+Quel outil est utilisé pour conteneuriser une application de Machine Learning ?,Docker.
+Quel logiciel est suggéré pour surveiller la dérive des prédictions ($prediction\ drift$) d'un modèle en production ?,MLflow.
+L'entraînement d'un agent capable d'apprendre par essais et erreurs dans un environnement dynamique relève de l'apprentissage _____.,par renforcement (Reinforcement Learning)
+Nommez un algorithme d'apprentissage par renforcement mentionné dans le guide.,DQN ou PPO.
+Quelle bibliothèque est devenue le standard pour les environnements d'apprentissage par renforcement ?,Gymnasium (anciennement OpenAI Gym).
+"Selon les professionnels, quel pourcentage du travail en Machine Learning est consacré au nettoyage et à la préparation des données ?",$60$ à $80\%$.
+Quels sont les trois critères qui distinguent un projet de portfolio exceptionnel ?,"La résolution d'un problème réel, une approche de bout en bout et le reflet d'une curiosité authentique."
+Où un recruteur passe-t-il généralement ses 30 premières secondes pour évaluer un projet technique ?,Sur le fichier README du projet sur GitHub.
+Quelles sont les quatre parties recommandées pour la rédaction d'une étude de cas de projet ?,"Le problème, l'approche, les résultats (avec métriques honnêtes) et ce que vous feriez différemment."
+Pourquoi est-il important d'inclure « ce que l'on ferait différemment » dans un portfolio ?,Cela signale une mentalité de croissance et un engagement critique envers son propre travail.
+"Pour un portfolio, vaut-il mieux avoir vingt projets rapides ou trois à cinq projets complets ?",Trois à cinq projets construits de bout en bout.
+Quel outil permet de créer rapidement des tableaux de bord interactifs pour présenter des résultats ML ?,Streamlit.
+Pourquoi l'utilisation de données réelles et « sales » est-elle mieux valorisée que les datasets propres de Kaggle ?,"Elle démontre la capacité du candidat à gérer l'ingénierie des caractéristiques et le nettoyage, essentiels en entreprise."
+"Dans la prédiction immobilière, quel est l'avantage d'expérimenter les régularisations Ridge et Lasso ?",Cela permet de voir comment elles affectent les prédictions sur le jeu de test et gèrent le surapprentissage.
+Quel est l'objectif de la « méthode du coude » ($elbow\ method$) en clustering ?,Choisir le nombre optimal de clusters en observant la diminution de l'inertie.
+Concept : Surapprentissage ($Overfitting$),Définition : Situation où un modèle apprend trop les bruits des données d'entraînement et échoue à généraliser sur de nouvelles données.
+Concept : Métriques d'évaluation de régression,Définition : Mesures telles que la RMSE ($Root\ Mean\ Square\ Error$) ou la MAE ($Mean\ Absolute\ Error$) pour quantifier l'erreur de prédiction.
+Quel avantage offre PyTorch par rapport à un tutoriel vidéo TensorFlow selon le guide ?,La maîtrise de PyTorch est de plus en plus attendue pour les rôles de recherche et d'ingénierie ML.
+Comment appelle-t-on le fait qu'une classe (ex: fraude) soit massivement sous-représentée ?,Un déséquilibre des classes ($class\ imbalance$).
+"Dans un système RAG, à quoi sert la base de données vectorielle ?",À stocker et à rechercher efficacement des segments de documents basés sur leur similarité sémantique.
+Qu'est-ce qu'une $ablation\ study$ dans le contexte du Deep Learning ?,Une étude consistant à retirer ou modifier des composants (ex: régularisation) pour analyser leur impact sur la performance.
+Quel outil Python permet de télécharger des données financières historiques en direct ?,yfinance.
+Pourquoi le projet de prédiction des rendements d'IPO est-il considéré comme un bon projet Deep Learning ?,"Il utilise des données tabulaires plutôt que des images ou du texte, ce qui est plus rare et spécifique à certains domaines."
+Quelle est la différence entre $unigrams$ et $bigrams$ en NLP ?,Les $unigrams$ sont des mots uniques tandis que les $bigrams$ sont des paires de mots consécutifs.
+Quelle est l'utilité de la sérialisation de modèle avec des outils comme `joblib` ?,Sauvegarder un modèle entraîné pour pouvoir le charger et l'utiliser ultérieurement dans une application sans le réentraîner.
+"Dans le développement d'un projet personnel unique, quelle est la première étape suggérée ?",Lister cinq sujets qui vous intéressent ou vous frustrent personnellement.
+Quel est le risque de suivre uniquement des tutoriels étape par étape pour son portfolio ?,Les recruteurs ne peuvent pas distinguer votre propre réflexion de celle du créateur du tutoriel.
